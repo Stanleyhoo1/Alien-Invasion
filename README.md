@@ -1,6 +1,4 @@
 # Alien Invasion – Rescue Drone Game  
-## Stanley Hoo
-## SN: 25024347
 
 ---
 
@@ -160,4 +158,5 @@ make all
 ```bash
 make clean
 ```
+
 
